@@ -1,0 +1,16 @@
+public class IfElseExample {
+
+    public static void main(String[] args) {
+
+        int number = 15;
+
+        if (number > 0) {
+            System.out.println(number + " is a Positive Number");
+        } else if (number < 0) {
+            System.out.println(number + " is a Negative Number");
+        } else {
+            System.out.println("The number is Zero");
+        }
+
+    }
+}
